@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.1](https://github.com/thangved/ctu-extension/compare/v1.0.0...v1.0.1) (2026-12-13)
+
+
+### Bug Fixes
+
+* **timetable:** replace removed Button.Group with Space.Compact for antd 6 ([89c6d79](https://github.com/thangved/ctu-extension/commit/89c6d79ccb25ae7144f5e79e96557557669ce296))
+
 ## 1.0.0 (2026-07-30)
 
 ### Bug Fixes
