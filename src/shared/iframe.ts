@@ -23,5 +23,4 @@ export type IframeEventDataFindGroupsSuccess = {
 };
 
 export type IframeEventData =
-	| IframeEventDataFindGroups
-	| IframeEventDataFindGroupsSuccess;
+	IframeEventDataFindGroups | IframeEventDataFindGroupsSuccess;
