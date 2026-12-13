@@ -1,6 +1,5 @@
 import { SaveOutlined, SyncOutlined } from '@ant-design/icons';
-import { Button, Card, message } from 'antd';
-import ButtonGroup from 'antd/es/button/button-group';
+import { Button, Card, message, Space } from 'antd';
 import { useCallback, useEffect, useRef } from 'react';
 import { renderToString } from 'react-dom/server';
 import COLORS from '../../constants/colors';
@@ -117,7 +116,7 @@ const RenderTimetable = ({
 
 	return (
 		<Card size="small" style={{ margin: '10px 0' }}>
-			<ButtonGroup>
+			<Space.Compact>
 				<Button
 					type="primary"
 					icon={<SaveOutlined />}
@@ -129,7 +128,7 @@ const RenderTimetable = ({
 				<Button icon={<SyncOutlined />} onClick={handleReset}>
 					Đặt lại
 				</Button>
-			</ButtonGroup>
+			</Space.Compact>
 
 			<table className="ttb-table" ref={tableRef}>
 				<NativeTable />
